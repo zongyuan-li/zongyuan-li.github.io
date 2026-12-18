@@ -11,6 +11,7 @@ redirect_from:
   2. On the fully nonlinear Yamabe problem with constant boundary mean curvature. I. (With B.Z. Chu and Y.Y. Li) [arxiv](https://arxiv.org/abs/2410.09683)
   3. On one-space dimensional parabolic equations with measurable coefficients: Sobolev estimates and the Alexandrov maximum principle. (With H. Dong) [arxiv](https://arxiv.org/abs/2609.25568)
   4. On the $W^{2,p}$ solvability for mixed boundary value problems. (With R. Khandelwal) [arxiv](https://arxiv.org/abs/2609.30090)
+  5. Unique continuation for Neumann problems via Weiss-type monotonicity formulas. [arXiv](https://arxiv.org/abs/2612.29179)
 
 # Papers
 
